@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NYC Elite Agent Marketing Strategy</title>
+    <meta name="description" content="High-impact marketing collateral for New York's competitive real estate market.">
+
+    <!-- Fonts: Playfair Display for elegance (headings), Lato for readability (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- CSS VARIABLES & RESET --- */
+        :root {
+            --color-primary: #1a1a1a; /* NYC Charcoal */
+            --color-secondary: #f4f4f4; /* Off-White */
+            --color-accent: #c5a059; /* Muted Gold/Bronze */
+            --color-text: #333333;
+            --color-text-light: #666666;
+            --color-white: #ffffff;
+            
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Lato', sans-serif;
+
+            --spacing-xs: 8px;
+            --spacing-sm: 16px;
+            --spacing-md: 32px;
+            --spacing-lg: 64px;
+            --spacing-xl: 96px;
+
+            --container-width: 1200px;
+            --border-radius: 4px;
+            --shadow-soft: 0 10px 30px rgba(0,0,0,0.05);
+            --shadow-hover: 0 20px 40px rgba(0,0,0,0.1);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--color-text);
+            background-color: var(--color-white);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: var(--font-heading);
+            color: var(--color-primary);
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        /* --- LAYOUT UTILITIES --- */
+        .container {
+            width: 90%;
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 var(--spacing-sm);
+        }
+
+        .section-padding {
+            padding: var(--spacing-xl) 0;
+        }
+
+        .text-center { text-align: center; }
+        .text-accent { color: var(--color-accent); }
+        .bg-light { background-color: var(--color-secondary); }
+
+        /* --- TYPOGRAPHY --- */
+        .section-title {
+            font-size: 2.5rem;
+            margin-bottom: var(--spacing-sm);
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: var(--color-text-light);
+            margin-bottom: var(--spacing-lg);
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* --- HEADER & HERO --- */
+        header {
+            position: absolute;
+            top: 0;
+            width: 100%;
+            z-index: 10;
+            padding: var(--spacing-md) 0;
+            color: var(--color-white);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            font-weight: 700;
+        }
+
+        .hero {
+            height: 90vh;
+            min-height: 600px;
+            background: linear-gradient(rgba(26, 26, 26, 0.6), rgba(26, 26, 26, 0.6)), url('https://picsum.photos/seed/nycarch/1920/1080') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--color-white);
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            margin-bottom: var(--spacing-sm);
+            color: var(--color-white);
+            text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        .hero-content p {
+            font-size: 1.5rem;
+            font-weight: 300;
+            margin-bottom: var(--spacing-md);
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 16px 32px;
+            background-color: var(--color-accent);
+            color: var(--color-white);
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            border-radius: var(--border-radius);
+            font-size: 0.9rem;
+            border: 2px solid var(--color-accent);
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            color: var(--color-accent);
+        }
+
+        /* --- CARDS & GRID --- */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--spacing-md);
+        }
+
+        .card {
+            background: var(--color-white);
+            padding: var(--spacing-md);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition);
+            border-top: 3px solid transparent;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+            border-top: 3px solid var(--color-accent);
+        }
+
+        .card-icon {
+            font-size: 2rem;
+            color: var(--color-accent);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .card h3 {
+            font-size: 1.4rem;
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .card p {
+            color: var(--color-text-light);
+            font-size: 0.95rem;
+            flex-grow: 1;
+        }
+
+        .card-tag {
+            display: inline-block;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--color-accent);
+            margin-bottom: var(--spacing-xs);
+            font-weight: 700;
+        }
+
+        /* --- FEATURE SECTIONS --- */
+        .feature-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: var(--spacing-lg);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .feature-text {
+            flex: 1 1 400px;
+        }
+
+        .feature-image {
+            flex: 1 1 400px;
+            height: 300px;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .feature-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .feature-image:hover img {
+            transform: scale(1.05);
+        }
+
+        /* --- HIGHLIGHT BOX --- */
+        .nyc-tip-box {
+            background-color: var(--color-primary);
+            color: var(--color-white);
+            padding: var(--spacing-lg);
+            border-radius: var(--border-radius);
+            margin: var(--spacing-xl) auto;
+            border: 1px solid var(--color-accent);
+            text-align: center;
+        }
+
+        .nyc-tip-box h3 {
+            color: var(--color-accent);
+            font-size: 1.8rem;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .nyc-tip-box p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            color: #ccc;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: var(--color-primary);
+            color: var(--color-white);
+            padding: var(--spacing-lg) 0;
+            text-align: center;
+        }
+
+        .footer-logo {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .footer-text {
+            color: #888;
+            margin-bottom: var(--spacing-md);
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2.5rem; }
+            .hero-content p { font-size: 1.1rem; }
+            .section-title { font-size: 2rem; }
+            .feature-row { flex-direction: column; }
+            .feature-image { width: 100%; height: 250px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">ESTATE NYC</div>
+                <div style="font-size: 0.9rem; letter-spacing: 1px; text-transform: uppercase;">Top Agent Marketing Collateral</div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Sophistication & Hyper-Local Expertise</h1>
+            <p>A strategic breakdown of high-impact collateral for New York's competitive real estate market.</p>
+            <a href="#digital" class="btn">Explore Strategy</a>
+        </div>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="section-padding bg-light text-center">
+        <div class="container">
+            <h2 class="section-title">The Standard of Excellence</h2>
+            <p class="section-subtitle">In a market driven by information and aesthetics, your materials must anticipate questions before they are asked. This portfolio is designed to reduce friction and establish immediate authority.</p>
+        </div>
+    </section>
+
+    <!-- DIGITAL MARKETING -->
+    <section id="digital" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Digital Marketing Materials</h2>
+            <p class="section-subtitle">Custom, mobile-responsive, and SEO-optimized assets designed to capture and convert leads.</p>
+            
+            <div class="grid">
+                <!-- Card 1 -->
+                <div class="card">
+                    <span class="card-tag">Web Presence</span>
+                    <div class="card-icon">🖥️</div>
+                    <h3>Property-Specific Landing Pages</h3>
+                    <p>Integrated 3D tours, neighborhood guides, mortgage calculators, and lead capture forms. SEO-optimized copy targeting specific neighborhoods and buildings.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="card">
+                    <span class="card-tag">Interactivity</span>
+                    <div class="card-icon">📐</div>
+                    <h3>Interactive Floor Plans</h3>
+                    <p>Clickable plans with room dimensions, furniture layouts, and renovation visualization tools—essential for pre-war co-op space planning.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="card">
+                    <span class="card-tag">Automation</span>
+                    <div class="card-icon">✉️</div>
+                    <h3>Email Campaign Series</h3>
+                    <p>A strategic 5-touch sequence: announcement, open house, price improvement, offer deadline, and "last chance." Segmented by buyer type.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="card">
+                    <span class="card-tag">Luxury</span>
+                    <div class="card-icon">🔒</div>
+                    <h3>Digital Offering Memorandum</h3>
+                    <p>Password-protected micro-sites for $3M+ properties featuring financial analysis, comps, and board requirements, mimicking commercial standards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRINT & TRADITIONAL -->
+    <section id="print" class="section-padding bg-light">
+        <div class="container">
+            <div class="feature-row">
+                <div class="feature-text">
+                    <span class="text-accent" style="font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">Tangible Assets</span>
+                    <h2 style="margin: var(--spacing-sm) 0;">Print & Traditional Materials</h2>
+                    <p style="margin-bottom: var(--spacing-md);">Despite the digital shift, high-quality print materials remain critical for NYC broker opens, concierge desks, and private viewings.</p>
+                    <ul style="display: flex; flex-direction: column; gap: var(--spacing-sm);">
+                        <li style="display: flex; align-items: start; gap: 10px;">
+                            <span class="text-accent">✦</span>
+                            <div><strong>Condensed Property Briefs:</strong> High-quality 8.5x14 cardstock with photography, key stats, and QR codes for quick scanning.</div>
+                        </li>
+                        <li style="display: flex; align-items: start; gap: 10px;">
+                            <span class="text-accent">✦</span>
+                            <div><strong>Architectural Feature Cards:</strong> Highlighting original details like fireplace mantels and exposed brick with historical context.</div>
+                        </li>
+                        <li style="display: flex; align-items: start; gap: 10px;">
+                            <span class="text-accent">✦</span>
+                            <div><strong>Building Amenity Guides:</strong> Laminated cards detailing usage procedures, hours, and recent upgrades for new developments.</div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="feature-image">
+                    <img src="https://picsum.photos/seed/blueprint/600/400" alt="Architectural Blueprint">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIDEO & MULTIMEDIA -->
+    <section id="video" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Video & Multimedia</h2>
+            <p class="section-subtitle">Lifestyle footage and analysis that build authority and emotional connection.</p>
+
+            <div class="grid">
+                <div class="card">
+                    <span class="card-tag">Lifestyle</span>
+                    <div class="card-icon">🎥</div>
+                    <h3>Neighborhood "Day in the Life"</h3>
+                    <p>60-90 second footage shot within 3 blocks: coffee runs, dog parks, and evening vibes using gimbal stabilization.</p>
+                </div>
+                <div class="card">
+                    <span class="card-tag">Authority</span>
+                    <div class="card-icon">📊</div>
+                    <h3>Agent Market Update Videos</h3>
+                    <p>Weekly 2-minute micro-market analyses filmed on location with data graphics overlaid to stay top-of-mind.</p>
+                </div>
+                <div class="card">
+                    <span class="card-tag">Innovation</span>
+                    <div class="card-icon">🛋️</div>
+                    <h3>Virtual Staging Walkthroughs</h3>
+                    <p>Video toggling between empty space and staged layouts to demonstrate potential without misleading buyers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENTIAL & HIGH TOUCH -->
+    <section id="experiential" class="section-padding bg-light">
+        <div class="container">
+            <div class="feature-row">
+                <div class="feature-image">
+                    <img src="https://picsum.photos/seed/invitation/600/400" alt="Luxury Invitation">
+                </div>
+                <div class="feature-text">
+                    <span class="text-accent" style="font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">The White Glove Treatment</span>
+                    <h2 style="margin: var(--spacing-sm) 0;">Experiential Materials</h2>
+                    <p style="margin-bottom: var(--spacing-md);">Positioning yourself as the expert who closes deals requires removing friction and offering exclusive experiences.</p>
+                    <ul style="display: flex; flex-direction: column; gap: var(--spacing-sm);">
+                        <li style="display: flex; align-items: start; gap: 10px;">
+                            <span class="text-accent">✦</span>
+                            <div><strong>Board Package Kits:</strong> Branded folders with checklists, financial templates, and timelines.</div>
+                        </li>
+                        <li style="display: flex; align-items: start; gap: 10px;">
+                            <span class="text-accent">✦</span>
+                            <div><strong>Broker Event Invitations:</strong> Wax-sealed physical invites with tasting menus from local Michelin partners.</div>
+                        </li>
+                        <li style="display: flex; align-items: start; gap: 10px;">
+                            <span class="text-accent">✦</span>
+                            <div><strong>"Before You Bid" Infographic:</strong> Visual guide explaining mansion tax, closing costs, and board interviews.</div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DATA DRIVEN & SOCIAL -->
+    <section id="data" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Data & Social Strategy</h2>
+            <div class="grid">
+                <div class="card">
+                    <span class="card-tag">Micro-Market</span>
+                    <h3>Hyper-Local Market Snapshot</h3>
+                    <p>Custom one-pager showing 12-month price trends and inventory for a specific 3-block radius, not just Manhattan-wide data.</p>
+                </div>
+                <div class="card">
+                    <span class="card-tag">Investment</span>
+                    <h3>Investment Analysis Calculator</h3>
+                    <p>PDF worksheets showing cap rates, tax benefits, and appreciation scenarios, including Airbnb comparables where allowed.</p>
+                </div>
+                <div class="card">
+                    <span class="card-tag">Social</span>
+                    <h3>Instagram Story Templates</h3>
+                    <p>Pre-built templates for "Building Financials," "Floor Plan," and "Offers Due" to create a professional archive.</p>
+                </div>
+                <div class="card">
+                    <span class="card-tag">Professional</span>
+                    <h3>LinkedIn Article Series</h3>
+                    <p>Deep dives into building demographics and flip tax history: "What the Offering Plan Doesn't Tell You."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- POST SALE & REFERRAL -->
+    <section id="post-sale" class="section-padding bg-light">
+        <div class="container">
+            <div class="feature-row">
+                <div class="feature-text">
+                    <span class="text-accent" style="font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">Long Term Growth</span>
+                    <h2 style="margin: var(--spacing-sm) 0;">Post-Sale & Referral Generation</h2>
+                    <p style="margin-bottom: var(--spacing-md);">Maintain dominance in your territory and keep the network alive after the closing table.</p>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                        <div>
+                            <h4>Closed Sale Map</h4>
+                            <p class="text-sm text-gray-600">Monthly updated map of recent sales mailed to your network as visual proof of territory dominance.</p>
+                        </div>
+                        <div>
+                            <h4>Client Case Studies</h4>
+                            <p class="text-sm text-gray-600">One-page narratives detailing how you solved difficult challenges (boards, pricing) with quantitative results.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="feature-image">
+                    <img src="https://picsum.photos/seed/map/600/400" alt="Map of Sales">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NYC SPECIFIC TIP -->
+    <section class="container">
+        <div class="nyc-tip-box">
+            <h3>Key NYC-Specific Tip</h3>
+            <p>"Always generate a <strong>'Flip Tax & Assessment Schedule'</strong> card—buyers will ask, and having it ready demonstrates you understand building financials better than competitors. For new developments, create a 'Development Timeline & Sponsor Unit Status' tracker."</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo">ESTATE NYC</div>
+            <p class="footer-text">Answering questions before they are asked, reducing friction in NYC's fast-paced market.</p>
+            <a href="#" class="btn" style="background: transparent; border-color: #fff;">Contact the Agent</a>
+            <p style="margin-top: 40px; font-size: 0.8rem; opacity: 0.5;">&copy; 2023 NYC Real Estate Marketing Strategy. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
